@@ -83,6 +83,9 @@ footer {
     display: flex;
     justify-content: flex-end;
 }
+.social-media a {
+    text-decoration: none;
+}
 
 
 
