@@ -53,7 +53,9 @@ footer {
     width: 100%;
     max-width: 840px;
 }
-
+.contact-form p {
+    text-align: left;
+}
 .contact-form {
     padding: 2rem;
 }
