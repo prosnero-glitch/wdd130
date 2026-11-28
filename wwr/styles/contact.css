@@ -98,7 +98,10 @@ footer {
 .employees h2 {
     grid-column: 1 / 4;
 }
+.employees {
+    column-gap: 60px;
+}
 .employees img {
     width: 200%;
-    gap: 20px;
+    
 }
